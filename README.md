@@ -632,7 +632,7 @@ The only Notion writes are the two modal submissions. Each is authorized the sam
 
 ## Current limitations
 
-Interactive requests run in the Vercel Function after the acknowledgement, so each one is bounded by the function's maximum duration (Vercel's default; not yet tuned, PLAN.md D5). Work cut off at that limit produces no Slack reply. A failure after the acknowledgement is visible only in the Vercel logs, not in Slack (#39).
+Interactive requests run in the Vercel Function after the acknowledgement, so each one is bounded by the function's maximum duration (Vercel's default of 300 s, which is also the Hobby plan's maximum; PLAN.md D5). Work cut off at that limit produces no Slack reply. A failure after the acknowledgement is visible only in the Vercel logs, not in Slack; this is the decided design (PLAN.md D4, #39).
 
 ## Possible next steps
 

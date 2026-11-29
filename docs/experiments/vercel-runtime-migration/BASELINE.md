@@ -193,4 +193,4 @@ Measured from GitHub run metadata (`gh run list` / `gh run view`, 1-second resol
 - Vercel's Node runtime **compiles** TypeScript using the root `tsconfig.json`. Its documentation describes TS files *inside `api/`*. It does not document how it handles `.ts` files imported from outside `api/` with explicit `.ts` extensions (`allowImportingTsExtensions`). **Unknown, see PLAN.md U1.**
 - Node 24 LTS is available for functions. The project's configured Node version is **not known** from the repository: there is no `engines` field and no `vercel.json`.
 - Vercel Cron: Hobby allows at most once per day, with ±59 min precision. Pro allows per-minute schedules.
-- The Vercel plan (Hobby or Pro) of this project is **not known** from the repository.
+- The Vercel plan (Hobby or Pro) of this project is **not known** from the repository. (Resolved later: Hobby, recorded 2026-11-29 in #39.)
